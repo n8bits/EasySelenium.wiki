@@ -1,0 +1,1 @@
+Easy Selenium is a collection of Selenium tools that make your life a bit easier. 
